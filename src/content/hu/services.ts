@@ -1,16 +1,16 @@
 /** Szolgáltatások oldal hero szövegek. */
 export const servicesPage = {
-  heading: "Kezelési területeink",
+  heading: "Alkalmazott terápiák",
   description:
     "Minden kezelés egyéni állapotfelméréssel kezdődik. Az első konzultáción közösen meghatározzuk a leghatékonyabb terápiás utat az Ön céljaihoz és panaszaihoz.",
 } as const;
 
 /** Szolgáltatások lista szekció. */
 export const servicesList = {
-  heading: "Összes kezelési terület",
+  heading: "Összes alkalmazott terápia",
   description:
     "Ismerje meg részletesen, miben segíthetünk – a gerincproblémáktól az ízületi fájdalmak és sérülések utáni rehabilitációig.",
-  listAriaLabel: "Kezelési területek listája",
+  listAriaLabel: "Alkalmazott terápiák listája",
 } as const;
 
 /** Egyéni kezelés aloldal. */

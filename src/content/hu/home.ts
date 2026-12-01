@@ -11,27 +11,23 @@ export const hero = {
 
 /** Főoldal — Kiemelt szolgáltatások szekció. */
 export const highlightedServices = {
-  heading: "Kiemelt kezelési területeink",
-  description: "Mozgásszervi panaszoktól a sportrehabilitációig – átfogó gyógytornász ellátás az egészségéért.",
-  listAriaLabel: "Kiemelt kezelési területek",
-  ctaButton: "Összes kezelési terület",
+  heading: "Kiemelt terápiák",
+  description:
+    "Mozgásszervi panaszoktól a sportrehabilitációig – átfogó gyógytornász ellátás az egészségéért.",
+  listAriaLabel: "Kiemelt terápiák",
+  ctaButton: "Összes alkalmazott terápia",
 } as const;
 
 /** Főoldal — Árak szekció. */
 export const pricingSection = {
   heading: "Árak",
-  items: [
-    { duration: "45 perc", price: "15 000 Ft" },
-  ],
-  note: "Házi kezelés esetén az útiköltséget külön számítom fel.",
+  items: [{ duration: "45 perc", price: "14 000 Ft" }],
 } as const;
 
 /** Főoldal — Kapcsolat szekció. */
 export const contactSection = {
   emailLabel: "E-mail",
   phoneLabel: "Telefon",
-  addressLabel: "Cím",
   areaLabel: "Ellátási terület",
-  streetViewLabel: "Utcakép megtekintése (Street View) →",
   contact: contactInfo,
 };

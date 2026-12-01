@@ -25,7 +25,7 @@ export function buildBreadcrumbSchema(serviceTitle: string, serviceSlug: string)
       {
         "@type": "ListItem",
         position: 2,
-        name: "Kezelési területek",
+        name: "Alkalmazott terápiák",
         item: `${BASE_URL}/services`,
       },
       {
@@ -38,7 +38,7 @@ export function buildBreadcrumbSchema(serviceTitle: string, serviceSlug: string)
   };
 }
 
-/** LocalBusiness + MedicalBusiness séma a rendelőhöz. */
+/** LocalBusiness + MedicalBusiness séma (házhoz járó szolgáltatás, cím nélkül). */
 export function buildLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
@@ -50,14 +50,7 @@ export function buildLocalBusinessSchema() {
         url: BASE_URL,
         telephone: contactInfo.phone,
         email: contactInfo.email,
-        image: `${BASE_URL}/og-image.png`,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Budai út 6.",
-          addressLocality: "Érd",
-          postalCode: "2030",
-          addressCountry: "HU",
-        },
+        image: `${BASE_URL}/thumbnail_ttgyt.png`,
         medicalSpecialty: "https://schema.org/Physiotherapy",
         areaServed: [
           { "@type": "City", name: "Érd" },

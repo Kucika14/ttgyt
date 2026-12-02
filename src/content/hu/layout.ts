@@ -8,7 +8,7 @@ export const skipLink = {
 /** Lábléc szövegek (a navigációs linkeket a navigation.ts tartalmazza). */
 export const footer = {
   brand: "TTGYT",
-  tagline: "Személyre szabott gyógytorna az egészségéért és mozgásszabadságáért.",
+  tagline: "Személyre szabott gyógytorna az egészségért és mozgásszabadságért.",
   navHeading: "Navigáció",
   navAriaLabel: "Lábléc navigáció",
   contactTitle: "Elérhetőség",

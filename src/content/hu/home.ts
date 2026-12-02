@@ -11,10 +11,10 @@ export const hero = {
 
 /** Főoldal — Kiemelt szolgáltatások szekció. */
 export const highlightedServices = {
-  heading: "Kiemelt terápiák",
+  heading: "Alkalmazott terápiák",
   description:
-    "Mozgásszervi panaszoktól a sportrehabilitációig – átfogó gyógytornász ellátás az egészségéért.",
-  listAriaLabel: "Kiemelt terápiák",
+    "Mozgásszervi panaszok, műtétek utáni- és sportrehabilitáció – átfogó gyógytornász ellátás.",
+  listAriaLabel: "Alkalmazott terápiák",
   ctaButton: "Összes alkalmazott terápia",
 } as const;
 
